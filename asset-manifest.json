@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/MSAINV-site/static/css/main.f2579334.css",
+    "main.js": "/MSAINV-site/static/js/main.7c817c38.js",
+    "index.html": "/MSAINV-site/index.html",
+    "main.f2579334.css.map": "/MSAINV-site/static/css/main.f2579334.css.map",
+    "main.7c817c38.js.map": "/MSAINV-site/static/js/main.7c817c38.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f2579334.css",
+    "static/js/main.7c817c38.js"
+  ]
+}
